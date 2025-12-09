@@ -1,0 +1,24 @@
+{
+  "name": "nodejs-graphql-server-yoga",
+  "version": "1.0.0",
+  "description": "Minimal Node.js GraphQL server using GraphQL Yoga with embedded GraphiQL UI and built-in 404/landing page handling",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node server.ts"
+  },
+  "keywords": ["nodejs", "graphql", "graphql-yoga", "graphiql", "typescript", "http-server"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@graphql-tools/schema": "^10.0.30",
+    "@graphql-yoga/node": "^3.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
